@@ -1,11 +1,8 @@
-"""Transactional history repository for SQLite and MySQL."""
-
 import hashlib
 import sqlite3
 import time
 from contextlib import contextmanager
 from .backup import MAX_BYTES, validate_records
-
 
 class Store:
     def __init__(self, path=None, mysql=None):
