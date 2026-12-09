@@ -13,4 +13,4 @@ test = ["pytest>=8,<10"]
 [project.scripts]
 clipview = "clipview.app:main"
 [tool.setuptools.packages.find]
-
+include = ["clipview*"]
