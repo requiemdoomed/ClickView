@@ -1,11 +1,8 @@
-"""Best-effort foreground process detection; unknown means do not capture."""
-
 import os
 import sys
 import subprocess
 
 DEFAULT_EXCLUSIONS = ("1password", "bitwarden", "keepass", "lastpass")
-
 
 def foreground_app():
     try:
@@ -63,8 +60,6 @@ def allowed(app, exclusions=DEFAULT_EXCLUSIONS, paused=False):
         )
     )
 
-
-# Narrow patterns avoid treating ordinary numbers or code as credentials.
 import re
 
 SECRET_PATTERNS = (
