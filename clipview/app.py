@@ -1,5 +1,3 @@
-"""Native clipboard history with explicit opt-in capture."""
-
 import os
 import sys
 from pathlib import Path
