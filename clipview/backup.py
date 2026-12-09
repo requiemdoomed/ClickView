@@ -1,5 +1,3 @@
-"""Versioned, bounded interchange format for desktop and browser history."""
-
 import json
 import math
 import os
@@ -9,7 +7,6 @@ from pathlib import Path
 MAX_BYTES = 100_000
 MAX_BACKUP = 10_000_000
 MAX_ITEMS = 2000
-
 
 def validate_records(records):
     if not isinstance(records, list) or len(records) > MAX_ITEMS:
@@ -80,7 +77,6 @@ def encode_backup(records):
     if len(raw.encode("utf-8")) > MAX_BACKUP:
         raise ValueError("Backup exceeds 10 MB. Export a smaller collection.")
     return raw
-
 
 def write_backup(path, records):
     """Replacing a backup only after a complete write; keeping private permissions."""
